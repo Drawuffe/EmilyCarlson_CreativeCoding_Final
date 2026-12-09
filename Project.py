@@ -75,6 +75,6 @@ def GenerateImage():
 
   blended5.save("stacked_output.png")
 
-  my_picture = Image.open("/content/stacked_output.png")
+  my_picture = Image.open("/content/EmilyCarlson_CreativeCoding_Final/stacked_output.png")
   width, height = my_picture.size
   display(my_picture)
