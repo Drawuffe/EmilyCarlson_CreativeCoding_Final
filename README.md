@@ -25,7 +25,7 @@ GenerateImage()
 
 Or click below to open an example notebook in Google Colab and generate your own poster!
 
-[![Open In Colab]([https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1zNzpmjo-DxmOubNH1tTY58AlxK4rNTaZ?usp=sharing)
+[![Open In Colab](https://colab.research.google.com/drive/1x51myUWqPNhsiVJhb_pI7igwiA0WA_k3?usp=sharing)
 
 ### How to Use
 
