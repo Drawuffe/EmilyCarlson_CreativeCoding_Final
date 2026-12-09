@@ -1,8 +1,10 @@
-from Palette import palette_options, palette_names
-from Images import image_sel, image_names
-from PIL import Image, ImageChops
+
 
 def GenerateImage():
+
+  from Palette import palette_options, palette_names
+  from Images import image_sel, image_names
+  from PIL import Image, ImageChops
 
   #input for the image size
   width_size = int(input("Image width: "))
