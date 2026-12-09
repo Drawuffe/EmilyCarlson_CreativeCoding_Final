@@ -1,3 +1,5 @@
+from Palette import palette_options, palette_names
+
 def GenerateImage():
 
   width_size = int(input("Image width: "))
