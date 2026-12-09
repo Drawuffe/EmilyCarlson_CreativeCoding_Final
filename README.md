@@ -8,13 +8,16 @@
 
 ## About the Project
 
-[Write a short description of your project. What was the idea behind your poster generator? What visual qualities or design ideas inspired it? How does the program combine everyone's individual tile designs into a unified composition?]
-
-## The Interface
-
-## Try it yourself
+This proposal was to create a customizable photo collage system that takes inputs for color, alpha, and images to curate 1 collaged overlapping image that can be used as a reference for drawings and painting. This interested me the most because I often create art pieces that reflect this style of overlapping of images to make movement in a still image, and I think this tool would be very useful for me to make multiple reference images faster and test different variations when curating a final image for an art piece.
 
 ## How to use your own images
+
+1. Clone the project.
+2. Upload 4 image files that you would like to create a collaged image with.
+3. Go into the `Palette.py` and uncomment/edit it where the comments tell you to edit it (make sure to add the name of the palette to the list of names at the top of the script.
+4. Run the code and make your own collage!
+
+## Try it yourself
 
 Copy this code into a Colab Notebook.
 
