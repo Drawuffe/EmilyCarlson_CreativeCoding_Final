@@ -18,8 +18,7 @@ Copy this code into a Colab Notebook.
 
 ```python
 !git clone https://github.com/Drawuffe/EmilyCarlson_CreativeCoding_Final.git
-%cd EmilyCarlson-Creative-Coding-Final
-!pip install -r requirments.txt
+%cd EmilyCarlson_CreativeCoding_Final
 from Project import GenerateImage
 GenerateImage()
 ```
