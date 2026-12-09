@@ -1,6 +1,6 @@
 # [Generative Poster Group project]
 
-![Example final poster](ExampleImage.png)
+![Example final poster](stacked_output_example.png)
 
 **Created by:** Emily Carlson
 **Course:** Creative Coding, Pratt Institute  
