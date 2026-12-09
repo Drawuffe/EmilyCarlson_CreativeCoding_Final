@@ -1,6 +1,6 @@
 from Palette import palette_options, palette_names
 from Images import image_sel
-from PIL import Image
+from PIL import Image, ImageChops
 
 def GenerateImage():
 
