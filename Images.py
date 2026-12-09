@@ -17,3 +17,4 @@ def image_sel(image_selection):
     img3 = Image.open("/content/EmilyCarlson_CreativeCoding_Final/Face_3.jpg").convert("RGBA")
     img4 = Image.open("/content/EmilyCarlson_CreativeCoding_Final/Face_4.jpg").convert("RGBA")
     return img1, img2, img3, img4
+  #Here is where you ca add your own images to collage
