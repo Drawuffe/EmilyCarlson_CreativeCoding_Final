@@ -1,5 +1,6 @@
 from Palette import palette_options, palette_names
 from Images import image_sel
+from PIL import Image
 
 def GenerateImage():
 
