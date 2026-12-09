@@ -1,4 +1,4 @@
-# [Generative Poster Group project]
+# Creative Coding Final
 
 ![Example final poster](stacked_output_example.png)
 
@@ -13,6 +13,8 @@
 ## The Interface
 
 ## Try it yourself
+
+## How to use your own images
 
 Copy this code into a Colab Notebook.
 
@@ -31,8 +33,8 @@ Or click below to open an example notebook in Google Colab and generate your own
 
 1. Open the notebook in Google Colab.
 2. Run the setup cells to download the project code and install the required libraries.
-3. Run the cell that calls the function and prompts the user to choose a title, grid dimensions, and color palette.
-4. Your own poster will be saved as poster.svg!
+3. Run the cell that calls the function and prompts the user to choose a size, color palette, image references, and desired opacity for the overlap.
+4. Your own poster will be saved as stacked_output.png!
 
 ## Files
 
