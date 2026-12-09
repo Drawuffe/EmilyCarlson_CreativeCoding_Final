@@ -24,8 +24,6 @@ def GenerateImage():
   else:
     palette = palette_options[p_name]
 
-  image_names = ["face1"]
-
   image_selection = input("Enter the name of the images you wish to use: ").lower()
   while image_selection not in image_names:
     print(f"Invalid image name. The valid names are {image_names}.")
