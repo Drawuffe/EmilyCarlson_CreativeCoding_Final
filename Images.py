@@ -1,5 +1,6 @@
 from PIL import Image
 
+image_names = ["face1"]
 
 class _ImageDict(dict):
 
